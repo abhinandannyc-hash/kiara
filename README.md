@@ -146,3 +146,4 @@ DuckDuckGo search, safe page fetch, calculator, long-term memory and a searchabl
 (both in ChromaDB).
 
 Tests: `python tests/test_backend.py` (no key needed) and, on Linux, `xvfb-run -a python tests/test_extension.py`.
+# kiara
